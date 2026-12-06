@@ -1,0 +1,17 @@
+{
+  "name": "Imperator – Die römischen Kaiser",
+  "short_name": "Imperator",
+  "description": "Lernhilfe zu den römischen Kaisern von Augustus bis zum Ende Westroms 476.",
+  "lang": "de",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F1EADB",
+  "theme_color": "#4A1650",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

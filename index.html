@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Imperator – Die römischen Kaiser</title>
+  <meta name="description" content="Lernhilfe zu den römischen Kaisern von Augustus bis zum Ende Westroms 476.">
+  <meta name="theme-color" content="#4A1650">
+  <meta name="color-scheme" content="light only">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Imperator">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-startup-image" href="splash.png">
+  <!-- Gegen weißen Blitz beim Start: Farben sofort setzen, bevor style.css geladen ist -->
+  <style>html{background:#4A1650}body{background:#F1EADB;margin:0}#intro{position:fixed;inset:0;background:#4A1650;z-index:100}</style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-on">
+  <div id="intro" aria-hidden="true">
+    <div class="in-marks"><i style="--d:.25s"></i><i style="--d:.31s"></i><i style="--d:.37s"></i><i style="--d:.43s"></i><i style="--d:.49s"></i><i style="--d:.55s"></i><i style="--d:.61s"></i><i style="--d:.67s"></i><i style="--d:.73s"></i><i style="--d:.79s"></i><i style="--d:.85s"></i><i style="--d:.91s"></i><i style="--d:.97s"></i></div>
+    <div class="in-seal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.99 20.65 A8.3 8.3 0 0 1 7.60 5.56 M14.01 20.65 A8.3 8.3 0 0 0 16.40 5.56" fill="none" stroke="currentColor" stroke-width="1.1"/><ellipse cx="8.89" cy="20.30" rx="1.75" ry="0.78" transform="rotate(167.0 8.89 20.30)"/><ellipse cx="5.91" cy="18.24" rx="1.75" ry="0.78" transform="rotate(192.2 5.91 18.24)"/><ellipse cx="4.09" cy="15.11" rx="1.75" ry="0.78" transform="rotate(217.4 4.09 15.11)"/><ellipse cx="3.77" cy="11.50" rx="1.75" ry="0.78" transform="rotate(242.6 3.77 11.50)"/><ellipse cx="5.02" cy="8.10" rx="1.75" ry="0.78" transform="rotate(267.8 5.02 8.10)"/><ellipse cx="7.60" cy="5.56" rx="1.75" ry="0.78" transform="rotate(293.0 7.60 5.56)"/><ellipse cx="15.11" cy="20.30" rx="1.75" ry="0.78" transform="rotate(13.0 15.11 20.30)"/><ellipse cx="18.09" cy="18.24" rx="1.75" ry="0.78" transform="rotate(-12.2 18.09 18.24)"/><ellipse cx="19.91" cy="15.11" rx="1.75" ry="0.78" transform="rotate(-37.4 19.91 15.11)"/><ellipse cx="20.23" cy="11.50" rx="1.75" ry="0.78" transform="rotate(-62.6 20.23 11.50)"/><ellipse cx="18.98" cy="8.10" rx="1.75" ry="0.78" transform="rotate(-87.8 18.98 8.10)"/><ellipse cx="16.40" cy="5.56" rx="1.75" ry="0.78" transform="rotate(-113.0 16.40 5.56)"/></svg><b>SPQR</b></div>
+    <div class="in-kicker">Senatus Populusque Romanus</div>
+    <div class="in-title">
+      <span class="in-w w1">Die Kaiser</span>
+      <span class="in-w w2">von</span>
+      <span class="in-w w3">Rom</span>
+    </div>
+    <div class="in-counter">
+      <div class="in-num" id="inNum">I</div>
+      <div class="in-name" id="inName">Augustus</div>
+      <div class="in-years" id="inYears">27 v. Chr. – 14 n. Chr.</div>
+    </div>
+    <div class="in-stripes"><b style="--d:.05s"></b><b style="--d:.15s"></b><b style="--d:.25s"></b></div>
+    <div class="in-skip">Tippen zum Überspringen</div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="seal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.99 20.65 A8.3 8.3 0 0 1 7.60 5.56 M14.01 20.65 A8.3 8.3 0 0 0 16.40 5.56" fill="none" stroke="currentColor" stroke-width="1.1"/><ellipse cx="8.89" cy="20.30" rx="1.75" ry="0.78" transform="rotate(167.0 8.89 20.30)"/><ellipse cx="5.91" cy="18.24" rx="1.75" ry="0.78" transform="rotate(192.2 5.91 18.24)"/><ellipse cx="4.09" cy="15.11" rx="1.75" ry="0.78" transform="rotate(217.4 4.09 15.11)"/><ellipse cx="3.77" cy="11.50" rx="1.75" ry="0.78" transform="rotate(242.6 3.77 11.50)"/><ellipse cx="5.02" cy="8.10" rx="1.75" ry="0.78" transform="rotate(267.8 5.02 8.10)"/><ellipse cx="7.60" cy="5.56" rx="1.75" ry="0.78" transform="rotate(293.0 7.60 5.56)"/><ellipse cx="15.11" cy="20.30" rx="1.75" ry="0.78" transform="rotate(13.0 15.11 20.30)"/><ellipse cx="18.09" cy="18.24" rx="1.75" ry="0.78" transform="rotate(-12.2 18.09 18.24)"/><ellipse cx="19.91" cy="15.11" rx="1.75" ry="0.78" transform="rotate(-37.4 19.91 15.11)"/><ellipse cx="20.23" cy="11.50" rx="1.75" ry="0.78" transform="rotate(-62.6 20.23 11.50)"/><ellipse cx="18.98" cy="8.10" rx="1.75" ry="0.78" transform="rotate(-87.8 18.98 8.10)"/><ellipse cx="16.40" cy="5.56" rx="1.75" ry="0.78" transform="rotate(-113.0 16.40 5.56)"/></svg></div>
+      <div class="titles">
+        <div class="kicker">SPQR · Lernhilfe 27 v. Chr. – 476</div>
+        <h1 class="brand">Die Kaiser <span>von</span> Rom</h1>
+      </div>
+    </div>
+    <div class="stripes" aria-hidden="true"></div>
+  </header>
+
+  <main id="view" class="view" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Navigation" id="tabbar"></nav>
+
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-backdrop" data-close></div>
+    <div class="sheet-panel" role="dialog" aria-modal="true">
+      <button class="sheet-close" data-close aria-label="Schließen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="square"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg></button>
+      <div id="sheet-content"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
